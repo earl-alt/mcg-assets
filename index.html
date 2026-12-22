@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OG with an Eye, an Ear and a Heart | Earl McGhee</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Nine photographs from Earl McGhee’s archive, from Jug Against Lights to Self-Portrait.">
+<meta name="author" content="Earl McGhee">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://portfolio.whathadhappenedwas.ai/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101010'/%3E%3Cpath d='M47 13H17V51H47M17 31H41' fill='none' stroke='%23e1ae71' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="images/Jug.jpg" as="image">
+<style>
+@font-face{font-family:Record;src:url(book.ttf);font-display:swap}
+@font-face{font-family:Record;src:url(italic.ttf);font-style:italic;font-display:swap}
+:root{--ink:#101010;--chalk:#f8f5ea;--brass:#e1ae71;--edge:clamp(20px,4.6vw,104px);--small:clamp(.75rem,.68rem + .2vw,.875rem);--copy:clamp(.91rem,.83rem + .2vw,1.06rem);--title:clamp(3rem,min(6.9vw,11.2vh),9rem);--brand:clamp(1.8rem,2.4vw,2.75rem);--sub:clamp(1.3rem,1.9vw,2rem);color-scheme:dark}
+*{box-sizing:border-box}body,h1,h2,figure,p{margin:0}body{background:var(--ink);color:var(--chalk);font:var(--copy)/1.45 "Helvetica Neue",Arial,sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+button:focus-visible{outline:2px solid var(--brass);outline-offset:4px}button:hover{color:var(--brass)}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.45}
+.label{font-size:var(--small);text-transform:uppercase;letter-spacing:.16em;font-weight:500}
+header{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:0 var(--edge);height:clamp(76px,11vh,116px);background:linear-gradient(#090909aa,transparent)}
+.brand{font:400 var(--brand)/1 Record,Georgia,serif;letter-spacing:-.025em}.brand small{font:var(--small) Arial,sans-serif;letter-spacing:.18em;padding-left:17px;border-left:1px solid #ffffff68;margin-left:9px}
+.cover{min-height:510px;height:calc(100svh - clamp(116px,16vh,180px));position:relative;isolation:isolate;background:#0c0c0f;overflow:hidden}
+.cover>img{position:absolute;left:0;top:0;width:84%;height:100%;object-fit:cover;object-position:0 42%;mask-image:linear-gradient(to right,#000 58%,transparent);z-index:-1}
+.text{position:absolute;left:49%;top:50%;transform:translateY(-42%);right:2%}
+.text .label,.accent{color:var(--brass)}
+.text .label{display:flex;align-items:center;gap:14px}.text .label:before{content:"";width:37px;height:1px;background:currentColor}
+h1,h2{font:400 var(--title)/.99 Record,Georgia,serif;letter-spacing:-.025em}h1{margin:.31em 0 .48em}
+h1 span{white-space:nowrap;display:block}h1 i{font-weight:400}
+.start{padding:0 0 10px;border-bottom:1px solid var(--brass);gap:23px}
+.start svg{width:32px;stroke-width:1.2}.start:hover svg{transform:translateX(4px)}
+.legend{position:absolute;bottom:25px;left:var(--edge);font-size:var(--small);color:#eee9e1;background:#08080875;padding:5px 9px}
+.rail{padding:clamp(19px,3vh,40px) var(--edge);display:flex;align-items:center;gap:3.5vw;justify-content:space-between;min-height:clamp(116px,16vh,180px);border-top:1px solid #383635}
+.strip{display:flex;align-items:center;gap:clamp(6px,1vw,19px);width:78%;justify-content:space-between}
+.strip button{width:100%;height:clamp(50px,5.2vw,112px);overflow:hidden;opacity:.72;transition:opacity .2s}.strip img{width:100%;height:100%;object-fit:cover}.strip button:hover,.strip button:focus-visible,.strip button:first-child{opacity:1}
+.strip button:first-child img{object-position:10% center}
+.play{white-space:nowrap;gap:10px}.play svg{width:18px}
+dialog{margin:0;inset:0;border:0;width:100%;height:100dvh;max-width:none;max-height:none;padding:0;background:#101010;color:var(--chalk)}
+dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:78px;padding:0 var(--edge)}
+.close,.step{width:44px;height:44px}
+.bar .close{margin-right:-10px}.bar .play{margin-left:auto}
+#sheet h2{font-size:var(--brand);letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 3vw;padding:2vh var(--edge) 8vh}
+.grid button{display:flex;flex-direction:column;align-items:stretch;gap:14px;text-align:left}
+.grid img{height:clamp(200px,23vw,52vh);width:100%;object-fit:contain;background:#191918}
+.grid span{display:flex;gap:16px;align-items:baseline}.grid b{font-size:var(--small);color:var(--brass);font-weight:400}
+#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#plate{position:relative;overflow:hidden;touch-action:pan-y pinch-zoom}
+#plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .45s ease-in-out}
+#plate .active{opacity:1}#viewer.running #plate img{transition:opacity 1.5s ease}
+#viewer.running .active{animation:drift 10s ease-out both}
+@keyframes drift{from{transform:scale(.96)}to{transform:scale(1)}}
+.caption{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,50px);min-height:88px;padding:12px var(--edge)}
+#caption{font:var(--sub)/1.15 Record,Georgia,serif;text-align:center;min-width:min(43vw,380px)}
+#number{color:var(--brass);font-variant-numeric:tabular-nums}
+@media(max-width:730px) and (orientation:portrait){
+ .brand small{display:none}.cover{height:calc(100svh - 104px);min-height:590px}
+ .cover>img{width:100%;height:73%;mask-image:linear-gradient(#000 58%,transparent 100%);object-position:0 40%}
+ .text{top:auto;bottom:5.8%;left:var(--edge);transform:none}
+ h1{font-size:clamp(3.5rem,min(13.4vw,7.7svh),5.1rem);margin:.3em 0 .46em}
+ .legend{display:none}.rail{padding:14px var(--edge);min-height:104px;gap:12px}
+ .strip{flex:1;overflow-x:auto;scrollbar-width:none;gap:6px}.strip button{flex:none;width:65px;height:60px}
+ .rail .play{width:42px;height:42px;border:1px solid #888;border-radius:50%}.rail .play span{display:none}
+ .grid{grid-template-columns:repeat(2,1fr);gap:22px 12px}.grid img{height:40vw}.grid span{display:block;font-size:var(--small)}
+ .grid b{display:block;margin-bottom:3px}.caption{padding-inline:8px}.caption button{flex:none}#caption{min-width:0;flex:1}
+ .bar{height:66px}.label{letter-spacing:.11em}
+}
+@media(max-width:370px){h1{font-size:3rem}.bar{gap:8px}.play{gap:6px}}
+@media(orientation:landscape) and (max-height:550px){.cover{height:100svh;min-height:350px}.bar{height:50px}.caption{min-height:52px;padding-block:2px}header{height:58px}.legend{bottom:10px}.text{transform:translateY(-36%)}h1{font-size:min(6.3vw,11vh)}}
+@media(prefers-reduced-motion:reduce){*,#viewer.running .active,#viewer.running #plate img{animation:none;transition:none}}
+.links{display:flex;gap:clamp(14px,2.6vw,48px);align-items:center}
+#note{background:#f0eadf;color:#241e19}
+#note .bar{border-bottom:1px solid #c8bdae}
+#note h2{font-size:var(--brand)}
+#note article{display:grid;grid-template-columns:1fr 1fr;max-width:1450px;gap:5vw;margin:0 auto;padding:6vh var(--edge)}
+#note article img{width:100%;display:block}
+#note figure{align-self:start;margin-top:6px}
+#note figcaption{font-size:var(--small);padding-top:9px;color:#5b524a}
+#note article p{margin:0 0 1.1em;line-height:1.56;max-width:49ch}
+#note .lead{font:400 clamp(2rem,3.1vw,3.7rem)/1.06 Record,Georgia,serif;letter-spacing:-.01em;margin-bottom:.7em}
+#note .start{border-color:#8e5a26;margin-top:8px}
+#note button:hover{color:#78562e}
+@media(max-width:775px){#note article{grid-template-columns:1fr;gap:26px;padding-block:24px 50px}.links{font-size:var(--small)}#index svg{display:none}.brand small{display:none}.brand{font-size:clamp(1.35rem,6.2vw,1.8rem)}}
+@media(max-width:365px){.links{gap:10px}.brand{font-size:1.25rem}}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 28 20"><path d="M1 10h25m-8-8 8 8-8 8"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol><symbol id="triangle" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9Z"/></symbol><symbol id="pause" viewBox="0 0 24 24"><path d="M8 3v18M16 3v18"/></symbol><symbol id="squares" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol></svg>
+<header><div class="brand">Earl McGhee <small>PHOTOGRAPHS</small></div><div class="links"><button id="about">The project</button><button id="index"><svg><use href="#squares"/></svg>Contact sheet</button></div></header>
+<main>
+<section class="cover">
+<img src="images/Jug.jpg" alt="Jug in profile, light tracing his face above the mouthpiece of his saxophone.">
+<div class="text"><p class="label">From the archive</p>
+<h1><span>OG with an <i>Eye,</i></span><span>an <i>Ear</i> and a <i>Heart</i></span></h1>
+<button class="start" id="start">View photographs<svg><use href="#arrow"/></svg></button></div>
+<p class="legend">01 &nbsp; / &nbsp; Jug Against Lights</p>
+</section>
+<div class="rail"><nav class="strip" aria-label="Photographs"></nav><button class="play" id="run" aria-label="Play silent slideshow"><svg><use href="#triangle"/></svg><span>Slideshow</span></button></div>
+</main>
+<dialog id="note" aria-label="The project">
+<div class="bar"><h2>The moving portrait studio</h2><button class="close" aria-label="Close project"><svg><use href="#x"/></svg></button></div>
+<article>
+<figure><img src="images/Self.jpg" alt="Earl McGhee at the viewfinder."><figcaption>Self-Portrait &nbsp; / &nbsp; Earl McGhee</figcaption></figure>
+<div>
+<p class="lead">“Who helped you get here tonight whose name isn’t on the bill?”</p>
+<p>That’s what I want to ask a musician after the last set. Then I’d like to meet that person, make a portrait and put a finished print in their hands.</p>
+<p>I’m an olde grey OG from Chicago. I photographed Freddie Hubbard at Mr. Kelly’s and designed and photographed the cover of Muhal Richard Abrams’s <i>Things to Come from Those Now Gone</i> for Delmark.</p>
+<p>Today I select and sequence the music for All That Jazz Global. I run a SEE systems consulting practice, and I’m a G7 color expert. Those three parts of my life travel together. I listen for the story, keep the names and permissions with the photographs, and stay with the picture all the way to the print.</p>
+<p>These nine pictures come from my archive. For the next chapter, I want to take my moving portrait studio to the streets and jazz rooms of Ghana, Japan, Malawi and South Africa.</p>
+<p>Earl McGhee &nbsp; / &nbsp; Bronzeville, Chicago</p>
+<button id="fromnote" class="start">View the nine photographs<svg><use href="#arrow"/></svg></button>
+</div>
+</article>
+</dialog>
+<dialog id="sheet" aria-label="Contact sheet">
+<div class="bar"><h2>Contact sheet</h2><button class="close" aria-label="Close contact sheet"><svg><use href="#x"/></svg></button></div>
+<div class="grid"></div>
+</dialog>
+<dialog id="viewer" aria-label="Photograph viewer">
+<div class="bar"><span id="number" class="label"></span><button class="play" id="toggle"><svg><use href="#triangle"/></svg><span>Slideshow</span></button><button class="close" aria-label="Close photograph"><svg><use href="#x"/></svg></button></div>
+<div id="plate"></div>
+<div class="caption"><button class="step" id="prev" aria-label="Previous photograph"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><p id="caption" aria-live="polite"></p><button class="step" id="next" aria-label="Next photograph"><svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<script>
+const works=[
+ ['Jug','Jug Against Lights','A saxophonist in profile, his eyes lowered and the mouthpiece catching the light.'],
+ ['Bill','Bill Brimfield','A close portrait of the trumpeter looking straight ahead over his instrument.'],
+ ['Freddie','Freddie Hubbard at Mr. Kelly’s','Hubbard in a light cap, the bell of his trumpet extending to the left.'],
+ ['Yusef','Yusef','A flute crosses the frame just below the musician’s face.'],
+ ['LaLomie','LaLomie','A singer in a knit cap at the microphone beneath two stage lights.'],
+ ['Marv','Backstage, Diamond and Marv','Two musicians in conversation, reflected in a warm dressing-room mirror.'],
+ ['Headphones','Brenda West, B&O','A woman leaning back with her eyes closed, smiling in headphones.'],
+ ['Ludie2','Miss Ludie','A direct gaze in a black-and-white portrait with a wide paper border.'],
+ ['Self','Self-Portrait','Earl McGhee looking through a camera, one hand supporting the lens.']
+];
+const $=s=>document.querySelector(s),viewer=$('#viewer'),sheet=$('#sheet'),plate=$('#plate'),digits=n=>String(n).padStart(2,'0');
+let slide=0,timer=null;
+works.forEach(([file,title,alt],i)=>{
+ const pic=new Image();pic.src='images/'+file+'.jpg';pic.alt=alt;plate.append(pic);
+ for(const sel of ['.strip','.grid']){
+  const b=document.createElement('button');b.setAttribute('aria-label','Open '+title);b.append(pic.cloneNode());b.onclick=()=>openAt(i);
+  if(sel==='.grid'){const span=document.createElement('span'),n=document.createElement('b');n.textContent=digits(i+1);span.append(n,title);b.append(span)}
+  $(sel).append(b);
+ }
+});
+function show(i){
+ slide=(i+works.length)%works.length;
+ [...plate.children].forEach((el,k)=>{el.classList.toggle('active',k===slide);el.setAttribute('aria-hidden',k!==slide)});
+ $('#number').textContent=digits(slide+1)+' / '+digits(works.length);$('#caption').textContent=works[slide][1];
+}
+function play(go){
+ clearInterval(timer);timer=go?setInterval(()=>show(slide+1),8500):null;
+ viewer.classList.toggle('running',go);$('#toggle span').textContent=go?'Pause':'Slideshow';
+ $('#toggle use').setAttribute('href',go?'#pause':'#triangle');
+}
+function openAt(i,run=false){show(i);viewer.showModal();play(run)}
+function step(d){play(false);show(slide+d)}
+$('#start').onclick=()=>openAt(0);$('#index').onclick=()=>sheet.showModal();
+$('#about').onclick=()=>{$('#note').showModal();$('#note').scrollTop=0};
+$('#fromnote').onclick=()=>{$('#note').close();openAt(0)};
+$('#run').onclick=()=>openAt(0,true);$('#toggle').onclick=()=>play(!timer);
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+document.querySelectorAll('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+viewer.onclose=()=>play(false);
+viewer.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}};
+let x;plate.ontouchstart=e=>x=e.touches.length===1?e.touches[0].clientX:null;
+plate.ontouchend=e=>{if(x===null)return;let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>50)step(dx>0?-1:1);x=null};
+document.onvisibilitychange=()=>{if(document.hidden)play(false)};
+</script>
+</body>
+</html>
