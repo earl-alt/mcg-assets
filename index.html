@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OG with an Eye, an Ear and a Heart | Earl McGhee</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Nine photographs from Earl McGhee’s archive, from Jug Against Lights to Self-Portrait.">
+<meta name="description" content="Ten photographs from Earl McGhee’s archive, from Jug Against Lights to Self-Portrait.">
 <meta name="author" content="Earl McGhee">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://portfolio.whathadhappenedwas.ai/">
@@ -40,6 +40,8 @@ h1 span{white-space:nowrap;display:block}h1 i{font-weight:400}
 .strip{display:flex;align-items:center;gap:clamp(6px,1vw,19px);width:78%;justify-content:space-between}
 .strip button{width:100%;height:clamp(50px,5.2vw,112px);overflow:hidden;opacity:.72;transition:opacity .2s}.strip img{width:100%;height:100%;object-fit:cover}.strip button:hover,.strip button:focus-visible,.strip button:first-child{opacity:1}
 .strip button:first-child img{object-position:10% center}
+.strip img[src$="Evert-Serve.jpg"]{object-position:center 29%}
+.strip img[src$="Evert-Court.jpg"]{object-position:25% 80%}
 .play{white-space:nowrap;gap:10px}.play svg{width:18px}
 dialog{margin:0;inset:0;border:0;width:100%;height:100dvh;max-width:none;max-height:none;padding:0;background:#101010;color:var(--chalk)}
 dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
@@ -48,7 +50,7 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 .bar .close{margin-right:-10px}.bar .play{margin-left:auto}
 #sheet h2{font-size:var(--brand);letter-spacing:0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 3vw;padding:2vh var(--edge) 8vh}
-.grid button{display:flex;flex-direction:column;align-items:stretch;gap:14px;text-align:left}
+.grid button{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-width:0;gap:14px;text-align:left}
 .grid img{height:clamp(200px,23vw,52vh);width:100%;object-fit:contain;background:#191918}
 .grid span{display:flex;gap:16px;align-items:baseline}.grid b{font-size:var(--small);color:var(--brass);font-weight:400}
 #viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
@@ -58,7 +60,8 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 #viewer.running .active{animation:drift 10s ease-out both}
 @keyframes drift{from{transform:scale(.96)}to{transform:scale(1)}}
 .caption{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,50px);min-height:88px;padding:12px var(--edge)}
-#caption{font:var(--sub)/1.15 Record,Georgia,serif;text-align:center;min-width:min(43vw,380px)}
+#caption{font:var(--sub)/1.15 Record,Georgia,serif;text-align:center;text-wrap:balance;min-width:min(43vw,380px)}
+.caption .step{flex:none}
 #number{color:var(--brass);font-variant-numeric:tabular-nums}
 @media(orientation:portrait){
  header{background:linear-gradient(#090909b8,#09090980 58%,transparent)}
@@ -156,9 +159,9 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 <p>That’s what I want to ask a musician after the last set. Then I’d like to meet that person, make a portrait and put a finished print in their hands.</p>
 <p>I’m an olde grey OG from Chicago. I photographed Freddie Hubbard at Mr. Kelly’s and designed and photographed the cover of Muhal Richard Abrams’s <i>Things to Come from Those Now Gone</i> for Delmark.</p>
 <p>Today I select and sequence the music for All That Jazz Global. I run a SEE systems consulting practice, and I’m a G7 color expert. Those three parts of my life travel together. I listen for the story, keep the names and permissions with the photographs, and stay with the picture all the way to the print.</p>
-<p>These nine pictures come from my archive. For the next chapter, I want to take my moving portrait studio to the streets and jazz rooms of Ghana, Japan, Malawi and South Africa.</p>
+<p>These ten pictures come from my archive. For the next chapter, I want to take my moving portrait studio to the streets and jazz rooms of Ghana, Japan, Malawi and South Africa.</p>
 <p>Earl McGhee &nbsp; / &nbsp; Bronzeville, Chicago</p>
-<button id="fromnote" class="start">View the nine photographs<svg><use href="#arrow"/></svg></button>
+<button id="fromnote" class="start">View the ten photographs<svg><use href="#arrow"/></svg></button>
 </div>
 </article>
 </dialog>
@@ -178,7 +181,8 @@ const works=[
  ['Freddie','Freddie Hubbard at Mr. Kelly’s','Hubbard in a light cap, the bell of his trumpet extending to the left.'],
  ['Yusef','Yusef','A flute crosses the frame just below the musician’s face.'],
  ['LaLomie','LaLomie','A singer in a knit cap at the microphone beneath two stage lights.'],
- ['Marv','Backstage, Diamond and Marv','Two musicians in conversation, reflected in a warm dressing-room mirror.'],
+ ['Evert-Serve','Chris Evert Lloyd, Virginia Slims of Chicago: The serve','Multiple exposures trace Chris Evert Lloyd’s serve from the toss through the follow-through.'],
+ ['Evert-Court','Chris Evert Lloyd, Virginia Slims of Chicago: Across the court','Chris Evert Lloyd reaches for a high shot, her racket blurred against the spectators.'],
  ['Headphones','Brenda West, B&O','A woman leaning back with her eyes closed, smiling in headphones.'],
  ['Ludie2','Miss Ludie','A direct gaze in a black-and-white portrait with a wide paper border.'],
  ['Self','Self-Portrait','Earl McGhee looking through a camera, one hand supporting the lens.']
