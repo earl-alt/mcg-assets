@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OG with an Eye, an Ear and a Heart | Earl McGhee</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Twelve photographs from Earl McGhee’s archive, from Jug Against Lights to Self-Portrait.">
+<meta name="description" content="Twelve photographs from Earl McGhee’s archive, from Bill Brimfield to Smoking Self-Portrait.">
 <meta name="author" content="Earl McGhee">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://portfolio.whathadhappenedwas.ai/">
@@ -39,10 +39,12 @@ h1 span{white-space:nowrap;display:block}h1 i{font-weight:400}
 .rail{padding:clamp(19px,3vh,40px) var(--edge);display:flex;align-items:center;gap:3.5vw;justify-content:space-between;min-height:clamp(116px,16vh,180px);border-top:1px solid #383635}
 .strip{display:flex;align-items:center;gap:clamp(6px,1vw,19px);width:78%;justify-content:space-between}
 .strip button{width:100%;height:clamp(50px,5.2vw,112px);overflow:hidden;opacity:.72;transition:opacity .2s}.strip img{width:100%;height:100%;object-fit:cover}.strip button:hover,.strip button:focus-visible,.strip button:first-child{opacity:1}
-.strip button:first-child img{object-position:10% center}
+.strip img[src$="Bill-Spotted.jpg"]{object-position:center 40%}
+.strip img[src$="Jug-Spotted.jpg"]{object-position:10% center}
+.strip img[src$="Smoking-Self-Portrait.jpg"]{object-position:center 35%}
 .strip img[src$="Evert-Serve.jpg"]{object-position:center 29%}
 .strip img[src$="Evert-Court.jpg"]{object-position:25% 80%}
-.strip img[src$="Pam.jpg"]{object-position:15% center}
+.strip img[src$="Pam-Spotted.jpg"]{object-position:15% center}
 .strip img[src$="Portrait-1570.jpg"]{object-position:62% center}
 .play{white-space:nowrap;gap:10px}.play svg{width:18px}
 dialog{margin:0;inset:0;border:0;width:100%;height:100dvh;max-width:none;max-height:none;padding:0;background:#101010;color:var(--chalk)}
@@ -94,8 +96,8 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 #note .bar{border-bottom:1px solid #c8bdae}
 #note h2{font-size:var(--brand)}
 #note article{display:grid;grid-template-columns:1fr 1fr;max-width:1450px;gap:5vw;margin:0 auto;padding:6vh var(--edge)}
-#note article img{width:100%;display:block}
-#note figure{align-self:start;margin-top:6px}
+#note article img{max-width:100%;max-height:65svh;display:block}
+#note figure{align-self:start;justify-self:center;min-width:0;margin-top:6px}
 #note figcaption{font-size:var(--small);padding-top:9px;color:#5b524a}
 #note article p{margin:0 0 1.1em;line-height:1.56;max-width:49ch}
 #note .lead{font:400 clamp(2rem,3.1vw,3.7rem)/1.06 Record,Georgia,serif;letter-spacing:-.01em;margin-bottom:.7em}
@@ -155,7 +157,7 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 <dialog id="note" aria-label="The project">
 <div class="bar"><h2>The moving portrait studio</h2><button class="close" aria-label="Close project"><svg><use href="#x"/></svg></button></div>
 <article>
-<figure><img src="images/Self.jpg" alt="Earl McGhee at the viewfinder."><figcaption>Self-Portrait &nbsp; / &nbsp; Earl McGhee</figcaption></figure>
+<figure><img src="images/Smoking-Self-Portrait.jpg" alt="Earl McGhee faces left as smoke curls above him in the upper left of the frame."><figcaption>Smoking Self-Portrait &nbsp; / &nbsp; Earl McGhee</figcaption></figure>
 <div>
 <p class="lead">“Who helped you get here tonight whose name isn’t on the bill?”</p>
 <p>That’s what I want to ask a musician after the last set. Then I’d like to meet that person, make a portrait and put a finished print in their hands.</p>
@@ -178,18 +180,18 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 </dialog>
 <script>
 const works=[
- ['Jug','Jug Against Lights','A saxophonist in profile, his eyes lowered and the mouthpiece catching the light.'],
- ['Bill','Bill Brimfield','A close portrait of the trumpeter looking straight ahead over his instrument.'],
- ['Freddie','Freddie Hubbard at Mr. Kelly’s','Hubbard in a light cap, the bell of his trumpet extending to the left.'],
- ['Yusef','Yusef','A flute crosses the frame just below the musician’s face.'],
- ['LaLomie','LaLomie','A singer in a knit cap at the microphone beneath two stage lights.'],
+ ['Bill-Spotted','Bill Brimfield','A close portrait of the trumpeter looking straight ahead over his instrument.'],
+ ['Freddie-Spotted','Freddie Hubbard at Mr. Kelly’s','Hubbard in a light cap, the bell of his trumpet extending to the left.'],
+ ['Yusef-Spotted','Yusef','A flute crosses the frame just below the musician’s face.'],
+ ['LaLomie-Spotted','LaLomie','A singer in a knit cap at the microphone beneath two stage lights.'],
  ['Evert-Serve','Chris Evert Lloyd, Virginia Slims of Chicago: The serve','Multiple exposures trace Chris Evert Lloyd’s serve from the toss through the follow-through.'],
- ['Evert-Court','Chris Evert Lloyd, Virginia Slims of Chicago: Across the court','Chris Evert Lloyd reaches for a high shot, her racket blurred against the spectators.'],
- ['Pam','Pam','Pam leans forward in profile, looking left against a dark background.'],
+ ['Evert-Court','Chris Evert Lloyd, Virginia Slims of Chicago: The follow-through','Chris Evert Lloyd leans forward in her follow-through, her racket a blur above her head.'],
+ ['Pam-Spotted','Pam','Pam leans forward in profile, looking left against a dark background.'],
  ['Portrait-1570','Portrait','A close portrait of a woman looking directly at the camera, her hair framing her face.'],
  ['Headphones','Brenda West, B&O','A woman leaning back with her eyes closed, smiling in headphones.'],
  ['Ludie2','Miss Ludie','A direct gaze in a black-and-white portrait with a wide paper border.'],
- ['Self','Self-Portrait','Earl McGhee looking through a camera, one hand supporting the lens.']
+ ['Jug-Spotted','Jug Against Lights','A saxophonist in profile, his eyes lowered and the mouthpiece catching the light.'],
+ ['Smoking-Self-Portrait','Smoking Self-Portrait','Earl McGhee faces left as smoke curls above him in the upper left of the frame.']
 ];
 const $=s=>document.querySelector(s),viewer=$('#viewer'),sheet=$('#sheet'),plate=$('#plate'),digits=n=>String(n).padStart(2,'0');
 let slide=0,timer=null;
