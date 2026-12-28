@@ -10,7 +10,7 @@
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://portfolio.whathadhappenedwas.ai/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101010'/%3E%3Cpath d='M47 13H17V51H47M17 31H41' fill='none' stroke='%23e1ae71' stroke-width='5'/%3E%3C/svg%3E">
-<link rel="preload" href="images/Jug.jpg" as="image">
+<link rel="preload" href="images/Terrell-Mason.jpg" as="image">
 <style>
 @font-face{font-family:Record;src:url(book.ttf);font-display:swap}
 @font-face{font-family:Record;src:url(italic.ttf);font-style:italic;font-display:swap}
@@ -23,7 +23,11 @@ svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.45}
 header{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:0 var(--edge);height:clamp(76px,11vh,116px);background:linear-gradient(#090909aa,transparent)}
 .brand{font:400 var(--brand)/1 Record,Georgia,serif;letter-spacing:-.025em}.brand small{font:var(--small) Arial,sans-serif;letter-spacing:.18em;padding-left:17px;border-left:1px solid #ffffff68;margin-left:9px}
 .cover{min-height:510px;height:calc(100svh - clamp(116px,16vh,180px));position:relative;isolation:isolate;background:#0c0c0f;overflow:hidden}
-.cover>img{position:absolute;left:0;top:0;width:84%;height:100%;object-fit:cover;object-position:0 42%;mask-image:linear-gradient(to right,#000 58%,transparent);z-index:-1}
+.portrait{position:absolute;inset:0 53% 0 0;container-type:size;cursor:zoom-in}
+.portrait:focus-visible{outline-offset:-4px}
+.portrait img{width:min(100%,84cqh);height:100%;object-fit:cover;object-position:96% 48%;mask-image:linear-gradient(to right,transparent,#000 12%,#000 95%,transparent)}
+#portrait[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#portrait img{width:100%;height:100%;object-fit:contain}
 .text{position:absolute;left:49%;top:50%;transform:translateY(-42%);right:2%}
 .text .label,.accent{color:var(--brass)}
 .text .label{display:flex;align-items:center;gap:14px}.text .label:before{content:"";width:37px;height:1px;background:currentColor}
@@ -56,12 +60,19 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 .caption{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,50px);min-height:88px;padding:12px var(--edge)}
 #caption{font:var(--sub)/1.15 Record,Georgia,serif;text-align:center;min-width:min(43vw,380px)}
 #number{color:var(--brass);font-variant-numeric:tabular-nums}
+@media(orientation:portrait){
+ header{background:linear-gradient(#090909b8,#09090980 58%,transparent)}
+ header .brand,header button{text-shadow:0 1px 3px #000,0 0 8px #0009}
+ .cover{display:flex;flex-direction:column}
+ .portrait{position:relative;inset:auto;flex:1}
+ .portrait img{mask-image:linear-gradient(to right,transparent,#000 10%,#000 95%,transparent),linear-gradient(#000 88%,transparent);mask-composite:intersect}
+ .text{position:static;transform:none;padding:10px var(--edge) 4svh}
+ h1{font-size:clamp(2.7rem,min(13.4vw,7.7svh),5.1rem);margin:.3em 0 .46em}
+ .legend{bottom:12px}
+}
 @media(max-width:730px) and (orientation:portrait){
  .brand small{display:none}.cover{height:calc(100svh - 104px);min-height:590px}
- .cover>img{width:100%;height:73%;mask-image:linear-gradient(#000 58%,transparent 100%);object-position:0 40%}
- .text{top:auto;bottom:5.8%;left:var(--edge);transform:none}
- h1{font-size:clamp(3.5rem,min(13.4vw,7.7svh),5.1rem);margin:.3em 0 .46em}
- .legend{display:none}.rail{padding:14px var(--edge);min-height:104px;gap:12px}
+ .rail{padding:14px var(--edge);min-height:104px;gap:12px}
  .strip{flex:1;overflow-x:auto;scrollbar-width:none;gap:6px}.strip button{flex:none;width:65px;height:60px}
  .rail .play{width:42px;height:42px;border:1px solid #888;border-radius:50%}.rail .play span{display:none}
  .grid{grid-template-columns:repeat(2,1fr);gap:22px 12px}.grid img{height:40vw}.grid span{display:block;font-size:var(--small)}
@@ -92,14 +103,19 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 <header><div class="brand">Earl McGhee <small>PHOTOGRAPHS</small></div><div class="links"><button id="about">The project</button><button id="index"><svg><use href="#squares"/></svg>Contact sheet</button></div></header>
 <main>
 <section class="cover">
-<img src="images/Jug.jpg" alt="Jug in profile, light tracing his face above the mouthpiece of his saxophone.">
+<button class="portrait" aria-label="View full portrait of Terrell Mason" aria-haspopup="dialog">
+<img src="images/Terrell-Mason.jpg" alt="Terrell Mason looking to the right, diagonal bands of light across his forehead, eye and lips.">
+<span class="legend">Terrell Mason</span>
+</button>
 <div class="text"><p class="label">From the archive</p>
 <h1><span>OG with an <i>Eye,</i></span><span>an <i>Ear</i> and a <i>Heart</i></span></h1>
 <button class="start" id="start">View photographs<svg><use href="#arrow"/></svg></button></div>
-<p class="legend">01 &nbsp; / &nbsp; Jug Against Lights</p>
 </section>
 <div class="rail"><nav class="strip" aria-label="Photographs"></nav><button class="play" id="run" aria-label="Play silent slideshow"><svg><use href="#triangle"/></svg><span>Slideshow</span></button></div>
 </main>
+<dialog id="portrait" aria-label="Portrait of Terrell Mason">
+<div class="bar"><span>Terrell Mason</span><button class="close" aria-label="Close portrait"><svg><use href="#x"/></svg></button></div>
+</dialog>
 <dialog id="note" aria-label="The project">
 <div class="bar"><h2>The moving portrait studio</h2><button class="close" aria-label="Close project"><svg><use href="#x"/></svg></button></div>
 <article>
@@ -158,6 +174,9 @@ function play(go){
 }
 function openAt(i,run=false){show(i);viewer.showModal();play(run)}
 function step(d){play(false);show(slide+d)}
+const portrait=$('#portrait');
+portrait.append($('.portrait img').cloneNode());
+$('.portrait').onclick=()=>portrait.showModal();
 $('#start').onclick=()=>openAt(0);$('#index').onclick=()=>sheet.showModal();
 $('#about').onclick=()=>{$('#note').showModal();$('#note').scrollTop=0};
 $('#fromnote').onclick=()=>{$('#note').close();openAt(0)};
