@@ -1,0 +1,20 @@
+@font-face{font-family:"EB Garamond";src:url("Garamond-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+.muhal .tunnel-title,.meta .tunnel-title,.grid .tunnel-title,#caption.tunnel-title{
+ font:italic 400 clamp(16px,1.26vw,20px)/1.22 "EB Garamond",Garamond,serif;
+ text-transform:none;letter-spacing:normal;text-wrap:balance;
+}
+#caption.tunnel-title{font-size:clamp(17px,1.42vw,22px)}
+.grid .tunnel-title b{font-family:Arial,sans-serif;font-style:normal}
+.muhal .tunnel-title{display:block}
+@media(orientation:portrait){
+ #viewer #caption.tunnel-title{
+   transform:translateY(min(0px,calc((128.415vw - 100dvh + 166px) / 2)));
+ }
+ .foot #caption.tunnel-title{
+   transform:translateY(min(0px,calc((118.142vw - 100dvh + 146px) / 2)));
+ }
+}
+@media(max-width:600px){
+ .muhal .tunnel-title{font-size:18px}
+ .meta .tunnel-title,.grid .tunnel-title{font-size:16px}
+}

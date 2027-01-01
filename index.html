@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OG with an Eye, an Ear and a Heart | Earl McGhee</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Twelve photographs from Earl McGhee’s archive, from Bill Brimfield to Jug Against Lights.">
+<meta name="description" content="Earl McGhee’s Chicago archive in black and white and colour, from Bill Brimfield to the Ohio Players and The Chicago Seed.">
 <meta name="author" content="Earl McGhee">
 <meta name="referrer" content="no-referrer">
-<link rel="canonical" href="https://portfolio.whathadhappenedwas.ai/">
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101010'/%3E%3Cpath d='M47 13H17V51H47M17 31H41' fill='none' stroke='%23e1ae71' stroke-width='5'/%3E%3C/svg%3E">
 <link rel="preload" href="images/Terrell-Mason.jpg" as="image">
 <style>
@@ -131,7 +131,18 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
  .text{top:54%}
  .rail .play span{display:none}.rail .play svg{width:18px}.strip{flex:1}
 }
+.step:disabled{opacity:.2;cursor:default}.strip img[src*="Seed-"],.strip img[src*="Muhal-"]{object-fit:contain}.strip button{min-width:0}
+.strip img[src*="Source-"],.strip img[src*="_"]{object-fit:contain}
+.strip{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#655742 transparent}
+.strip button{flex:1 0 clamp(46px,3.7vw,78px)}
+@media(max-width:730px){.strip button{flex:0 0 65px}}
+.view-options{display:flex;align-items:center;gap:clamp(18px,2.5vw,38px);flex-wrap:wrap}
+.view-options .start{white-space:nowrap;gap:10px}
+#colour img{width:38px;height:22px;object-fit:cover;object-position:center}
+@media(max-width:400px){.view-options .start{font-size:14px;gap:7px}.view-options{gap:17px}}
+@media(max-width:350px),(orientation:landscape) and (max-width:650px){#colour img{display:none}}
 </style>
+<link rel="stylesheet" href="muhal.css">
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 28 20"><path d="M1 10h25m-8-8 8 8-8 8"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol><symbol id="triangle" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9Z"/></symbol><symbol id="pause" viewBox="0 0 24 24"><path d="M8 3v18M16 3v18"/></symbol><symbol id="squares" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol></svg>
@@ -144,9 +155,10 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 </button>
 <div class="text"><p class="label">From the archive</p>
 <h1><span>OG with an <i>Eye,</i></span><span>an <i>Ear</i> and a <i>Heart</i></span></h1>
-<button class="start" id="start">View photographs<svg><use href="#arrow"/></svg></button></div>
+<div class="view-options"><button class="start" id="run">Play all 29<svg><use href="#triangle"/></svg></button>
+<button class="start" id="colour">View colour<img src="images/Muhal-Color.jpg" alt=""></button></div></div>
 </section>
-<div class="rail"><nav class="strip" aria-label="Photographs"></nav><button class="play" id="run" aria-label="Play silent slideshow"><svg><use href="#triangle"/></svg><span>Slideshow</span></button></div>
+<div class="rail"><nav class="strip" aria-label="Photographs"></nav><button class="play" id="start" aria-label="View photographs one at a time"><span>One at a time</span><svg><use href="#arrow"/></svg></button></div>
 </main>
 <dialog id="portrait" aria-label="Portrait of Terrell Mason">
 <div class="bar"><span>Terrell Mason</span><button class="close" aria-label="Close portrait"><svg><use href="#x"/></svg></button></div>
@@ -159,9 +171,9 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 <p>That’s what I want to ask a musician after the last set. Then I’d like to meet that person, make a portrait and put a finished print in their hands.</p>
 <p>I’m an olde grey OG from Chicago. I photographed Freddie Hubbard at Mr. Kelly’s and designed and photographed the cover of Muhal Richard Abrams’s <i>Things to Come from Those Now Gone</i> for Delmark.</p>
 <p>Today I select and sequence the music for All That Jazz Global. I run a SEE systems consulting practice, and I’m a G7 color expert. Those three parts of my life travel together. I listen for the story, keep the names and permissions with the photographs, and stay with the picture all the way to the print.</p>
-<p>These twelve pictures come from my archive. For the next chapter, I want to take my moving portrait studio to the streets and jazz rooms of Ghana, Japan, Malawi and South Africa.</p>
+<p>These pictures come from my archive. For the next chapter, I want to take my moving portrait studio to the streets and jazz rooms of Ghana, Japan, Malawi and South Africa.</p>
 <p>Earl McGhee &nbsp; / &nbsp; Bronzeville, Chicago</p>
-<button id="fromnote" class="start">View the twelve photographs<svg><use href="#arrow"/></svg></button>
+<button id="fromnote" class="start">View the photographs<svg><use href="#arrow"/></svg></button>
 </div>
 </article>
 </dialog>
@@ -176,18 +188,35 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 </dialog>
 <script>
 const works=[
- ['Bill-Spotted','Bill Brimfield','A close portrait of the trumpeter looking straight ahead over his instrument.'],
- ['Freddie-Spotted','Freddie Hubbard at Mr. Kelly’s','Hubbard in a light cap, the bell of his trumpet extending to the left.'],
- ['Yusef-Spotted','Yusef','A flute crosses the frame just below the musician’s face.'],
- ['LaLomie-Spotted','LaLomie','A singer in a knit cap at the microphone beneath two stage lights.'],
- ['Evert-Serve-v2','Chris Evert Lloyd, Virginia Slims of Chicago: The serve','Multiple exposures trace Chris Evert Lloyd’s serve from the toss through the follow-through.'],
- ['Evert-Court-v2','Chris Evert Lloyd, Virginia Slims of Chicago: The follow-through','Chris Evert Lloyd leans forward in her follow-through, her racket a blur above her head.'],
- ['Pam-Spotted','Pam','Pam leans forward in profile, looking left against a dark background.'],
- ['Mrs-Williamson-Rich-Black','Mrs. Williamson','Mrs. Williamson looks directly at the camera, her hair framing her face.'],
- ['Carol-Coleman-Graphic','Carol Coleman','A maze of dark lines crosses Carol Coleman’s face, with a smaller figure at the lower right.'],
- ['Headphones','Brenda West, B&O','A woman leaning back with her eyes closed, smiling in headphones.'],
- ['Ludie2','Miss Ludie','A direct gaze in a black-and-white portrait with a wide paper border.'],
- ['Jug-Spotted','Jug Against Lights','A saxophonist in profile, his eyes lowered and the mouthpiece catching the light.']
+["Bill-Spotted","Bill Brimfield","A close portrait of the trumpeter looking straight ahead over his instrument."],
+["Freddie-Spotted","Freddie Hubbard at Mr. Kelly’s","Hubbard in a light cap, the bell of his trumpet extending to the left."],
+["Yusef-Spotted","Yusef","A flute crosses the frame just below the musician’s face."],
+["Source-01-Cover","The Source: Cover","A model holds a parasol behind her. The headline reads “Get it straight from The Source.”"],
+["Source-02-Inside-Front","The Source: Inside front","Two models lean together, with a third portrait inset at lower right."],
+["Source-03-Center","The Source: Center","A model in a hat fans out her printed skirt beside the fashion notes."],
+["Source-04-Page-Four","The Source: Interior","Two models in shorts jump together, one holding a cap."],
+["Source-05-Overleaf","The Source: Overleaf","A model in a cap and skirt beside a second portrait and the credit “Photo/Design by McGhee.”"],
+["Source-06-Back-Cover","The Source: Back cover","Horizontal portrait of a model in a wide blouse, with The Source logo and address at upper left."],
+["LaLomie-Spotted","LaLomie","A singer in a knit cap at the microphone beneath two stage lights."],
+["Evert-Serve-v2","Chris Evert Lloyd, Virginia Slims of Chicago: The serve","Multiple exposures trace Chris Evert Lloyd’s serve from the toss through the follow-through."],
+["Evert-Court-v2","Chris Evert Lloyd, Virginia Slims of Chicago: The follow-through","Chris Evert Lloyd leans forward in her follow-through, her racket a blur above her head."],
+["Pam-Spotted","Pam","Pam leans forward in profile, looking left against a dark background."],
+["Mrs-Williamson-Rich-Black","Mrs. Williamson","Mrs. Williamson looks directly at the camera, her hair framing her face."],
+["Carol-Coleman-Graphic","Carol Coleman","A maze of dark lines crosses Carol Coleman’s face, with a smaller figure at the lower right."],
+["Headphones","Brenda West, B&O","A woman leaning back with her eyes closed, smiling in headphones."],
+["Ludie2","Miss Ludie","A direct gaze in a black-and-white portrait with a wide paper border."],
+["Jug-Spotted","Jug Against Lights","A saxophonist in profile, his eyes lowered and the mouthpiece catching the light."],
+["Muhal-Tunnel","things to come from those now gone","The El tunnel alone. Red light trails converge beside the signal marked B 252."],
+["Muhal-Color","Muhal Richard Abrams: the color photograph","Red piano keys and streaks of light converge in the dark."],
+["Muhal-LP-Front","Things to Come from Those Now Gone: Delmark LP","The printed LP jacket with Muhal Richard Abrams and the album title above the photograph."],
+["03-Sugar_Stage_3","Ohio Players: Sugar, double neck","Sugar plays a double-neck guitar beside the Ohio Players name in lights."],
+["12-Sugar_Stage_6","Ohio Players: Sugar","The guitar neck crosses Sugar’s face in a close vertical portrait."],
+["14-Satch_Stage_Composite_7","Ohio Players: Satch","Multiple exposures of Satch in motion in a studded blue outfit."],
+["08-SoulTrain_Sugar_2","Ohio Players: Sugar on Soul Train","Sugar at lower right beneath the Soul Train mirror ball."],
+["06-Satch_Stage_Flute_1","Ohio Players: Satch, flute","Satch playing flute in profile at the microphone."],
+["05-Diamond_Stage_4","Ohio Players: Diamond","A shaft of golden light cuts across Diamond’s face below a bright arc."],
+["15-Sugar_Stage_19","Ohio Players: Sugar onstage","Sugar framed by orange stage lights, microphone and guitar."],
+["Seed-Wall-of-Truth","Chicago Seed, Vol. 6 No. 10: Wall of Truth","The Chicago Seed cover in orange, blue and black. The arch reads The Wall of Truth."]
 ];
 const $=s=>document.querySelector(s),viewer=$('#viewer'),sheet=$('#sheet'),plate=$('#plate'),digits=n=>String(n).padStart(2,'0');
 let slide=0,timer=null;
@@ -195,22 +224,25 @@ works.forEach(([file,title,alt],i)=>{
  const pic=new Image();pic.src='images/'+file+'.jpg';pic.alt=alt;plate.append(pic);
  for(const sel of ['.strip','.grid']){
   const b=document.createElement('button');b.setAttribute('aria-label','Open '+title);b.append(pic.cloneNode());b.onclick=()=>openAt(i);
-  if(sel==='.grid'){const span=document.createElement('span'),n=document.createElement('b');n.textContent=digits(i+1);span.append(n,title);b.append(span)}
+  if(sel==='.grid'){const span=document.createElement('span'),n=document.createElement('b');n.textContent=digits(i+1);if(file==='Muhal-Tunnel')span.className='tunnel-title';span.append(n,title);b.append(span)}
   $(sel).append(b);
  }
 });
 function show(i){
- slide=(i+works.length)%works.length;
+ slide=(i+works.length)%works.length;$('#prev').disabled=slide===0;$('#next').disabled=slide===works.length-1;
  [...plate.children].forEach((el,k)=>{el.classList.toggle('active',k===slide);el.setAttribute('aria-hidden',k!==slide)});
  $('#number').textContent=digits(slide+1)+' / '+digits(works.length);$('#caption').textContent=works[slide][1];
+ $('#caption').classList.toggle('tunnel-title',works[slide][0]==='Muhal-Tunnel');
 }
 function play(go){
- clearInterval(timer);timer=go?setInterval(()=>show(slide+1),8500):null;
- viewer.classList.toggle('running',go);$('#toggle span').textContent=go?'Pause':'Slideshow';
+ clearInterval(timer);
+ if(go&&slide===works.length-1)show(0);
+ timer=go?setInterval(()=>{show(slide+1);if(slide===works.length-1)play(false)},8500):null;
+ viewer.classList.toggle('running',go);$('#toggle span').textContent=go?'Pause':slide===works.length-1?'Replay':'Slideshow';
  $('#toggle use').setAttribute('href',go?'#pause':'#triangle');
 }
 function openAt(i,run=false){show(i);viewer.showModal();play(run)}
-function step(d){play(false);show(slide+d)}
+function step(d){show(Math.max(0,Math.min(works.length-1,slide+d)));play(false)}
 const portrait=$('#portrait');
 portrait.append($('.portrait img').cloneNode());
 $('.portrait').onclick=()=>portrait.showModal();
@@ -225,6 +257,13 @@ viewer.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefa
 let x;plate.ontouchstart=e=>x=e.touches.length===1?e.touches[0].clientX:null;
 plate.ontouchend=e=>{if(x===null)return;let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>50)step(dx>0?-1:1);x=null};
 document.onvisibilitychange=()=>{if(document.hidden)play(false)};
+const colourStart=works.findIndex(([file])=>file==='Muhal-Tunnel');
+$('#colour').onclick=()=>openAt(colourStart);
+const query=new URLSearchParams(location.search);
+if(query.has('source'))openAt(Math.max(0,works.findIndex(([file])=>file.startsWith('Source-'))));
+else if(query.has('muhal')||query.has('colour'))openAt(colourStart);
+else if(query.has('ohio'))openAt(works.findIndex(([file])=>file==='03-Sugar_Stage_3'));
+else if(query.has('show'))openAt(0,true);
 </script>
 </body>
 </html>
