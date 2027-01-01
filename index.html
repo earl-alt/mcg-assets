@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OG with an Eye, an Ear and a Heart | Earl McGhee</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Earl McGhee’s Chicago archive in black and white and colour, from Bill Brimfield to the Ohio Players and The Chicago Seed.">
+<meta name="description" content="Twenty-nine photographs from Earl McGhee’s Chicago archive, from Bill Brimfield to the Ohio Players and The Chicago Seed.">
 <meta name="author" content="Earl McGhee">
 <meta name="referrer" content="no-referrer">
 
@@ -136,11 +136,6 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 .strip{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#655742 transparent}
 .strip button{flex:1 0 clamp(46px,3.7vw,78px)}
 @media(max-width:730px){.strip button{flex:0 0 65px}}
-.view-options{display:flex;align-items:center;gap:clamp(18px,2.5vw,38px);flex-wrap:wrap}
-.view-options .start{white-space:nowrap;gap:10px}
-#colour img{width:38px;height:22px;object-fit:cover;object-position:center}
-@media(max-width:400px){.view-options .start{font-size:14px;gap:7px}.view-options{gap:17px}}
-@media(max-width:350px),(orientation:landscape) and (max-width:650px){#colour img{display:none}}
 </style>
 <link rel="stylesheet" href="muhal.css">
 </head>
@@ -155,8 +150,7 @@ dialog::backdrop{background:#101010}body:has(dialog[open]){overflow:hidden}
 </button>
 <div class="text"><p class="label">From the archive</p>
 <h1><span>OG with an <i>Eye,</i></span><span>an <i>Ear</i> and a <i>Heart</i></span></h1>
-<div class="view-options"><button class="start" id="run">Play all 29<svg><use href="#triangle"/></svg></button>
-<button class="start" id="colour">View colour<img src="images/Muhal-Color.jpg" alt=""></button></div></div>
+<button class="start" id="run">Play all 29<svg><use href="#triangle"/></svg></button></div>
 </section>
 <div class="rail"><nav class="strip" aria-label="Photographs"></nav><button class="play" id="start" aria-label="View photographs one at a time"><span>One at a time</span><svg><use href="#arrow"/></svg></button></div>
 </main>
@@ -257,12 +251,8 @@ viewer.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefa
 let x;plate.ontouchstart=e=>x=e.touches.length===1?e.touches[0].clientX:null;
 plate.ontouchend=e=>{if(x===null)return;let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>50)step(dx>0?-1:1);x=null};
 document.onvisibilitychange=()=>{if(document.hidden)play(false)};
-const colourStart=works.findIndex(([file])=>file==='Muhal-Tunnel');
-$('#colour').onclick=()=>openAt(colourStart);
 const query=new URLSearchParams(location.search);
 if(query.has('source'))openAt(Math.max(0,works.findIndex(([file])=>file.startsWith('Source-'))));
-else if(query.has('muhal')||query.has('colour'))openAt(colourStart);
-else if(query.has('ohio'))openAt(works.findIndex(([file])=>file==='03-Sugar_Stage_3'));
 else if(query.has('show'))openAt(0,true);
 </script>
 </body>
